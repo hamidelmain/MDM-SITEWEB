@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# بدّل example.com بدومينك الحقيقي
 Sitemap: https://mdm-native.web.app/sitemap.xml
