@@ -6,7 +6,7 @@
 window.MDM_CONFIG = {
   /* الدومين الرسمي بعد شرائه — مثال: "https://paraaman.ma"
      Domaine officiel après achat — ex. "https://paraaman.ma" */
-  SITE_URL: "https://example.com",
+  SITE_URL: "https://mdm-native.web.app",
 
   /* عدّل الثمن هنا / Modifiez les prix ici
      اتركه فارغاً "" ليظهر «اتصل بنا للثمن» بدل رقم.

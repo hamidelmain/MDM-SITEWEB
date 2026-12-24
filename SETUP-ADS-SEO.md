@@ -11,7 +11,7 @@
 ## 2. الدومين والنشر
 1. اشترِ الدومين (مثلاً paraaman.ma أو .com) من مسجل موثوق.
 2. انشر المجلد مجاناً على Cloudflare Pages أو Netlify: اسحب مجلد الموقع كاملاً، ثم اربط الدومين من إعدادات المشروع (Custom domain) واتبع تعليمات DNS.
-3. بعد ربط الدومين، استبدل `https://example.com` بدومينك في: `index.html` و`demo.html` و`acheter.html` (canonical وOpen Graph) و`sitemap.xml` و`robots.txt` و`config.js` (`SITE_URL`). بحث واستبدال واحد يكفي.
+3. بعد ربط الدومين، استبدل `https://mdm-native.web.app` بدومينك في: `index.html` و`demo.html` و`acheter.html` (canonical وOpen Graph) و`sitemap.xml` و`robots.txt` و`config.js` (`SITE_URL`). بحث واستبدال واحد يكفي.
 
 ## 3. SEO — ما هو مضمّن وما عليك فعله
 مضمّن: عناوين ووصف عربي مستهدف (برنامج تسيير المحلات، نقطة البيع المغرب، gestion commerciale Maroc)، Open Graph وTwitter Cards، بيانات منظمة JSON-LD (SoftwareApplication + FAQ)، sitemap.xml وrobots.txt، HTML دلالي، صور مضغوطة مع تحميل كسول ونص بديل.
